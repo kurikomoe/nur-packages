@@ -228,13 +228,13 @@
   };
   shellfirm = {
     pname = "shellfirm";
-    version = "v0.4.2";
+    version = "v0.4.3";
     src = fetchFromGitHub {
       owner = "kaplanelad";
       repo = "shellfirm";
-      rev = "v0.4.2";
+      rev = "v0.4.3";
       fetchSubmodules = false;
-      sha256 = "sha256-aE2WP2h+8wxuENA92VV633fvfyWqmcm1qIMPZZxjrEo=";
+      sha256 = "sha256-Fd8R5R5BpVEH0CzWt06cMp9NZU12j5URFMrgslfniAs=";
     };
   };
   tgt = {

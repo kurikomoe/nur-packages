@@ -418,12 +418,12 @@
             "name": null,
             "owner": "kaplanelad",
             "repo": "shellfirm",
-            "rev": "v0.4.2",
-            "sha256": "sha256-aE2WP2h+8wxuENA92VV633fvfyWqmcm1qIMPZZxjrEo=",
+            "rev": "v0.4.3",
+            "sha256": "sha256-Fd8R5R5BpVEH0CzWt06cMp9NZU12j5URFMrgslfniAs=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.4.2"
+        "version": "v0.4.3"
     },
     "tgt": {
         "cargoLock": null,
