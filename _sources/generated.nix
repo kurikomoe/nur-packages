@@ -187,13 +187,13 @@
   };
   opencode = {
     pname = "opencode";
-    version = "v2.4.2";
+    version = "v2.4.3";
     src = fetchFromGitHub {
       owner = "anomalyco";
       repo = "opencode";
-      rev = "v2.4.2";
+      rev = "v2.4.3";
       fetchSubmodules = false;
-      sha256 = "sha256-9TZ2myisKUFQGFsydllTiJYgCaUJ7snL2nYYdUVronY=";
+      sha256 = "sha256-pNxwS2rlG+P3513tUl2XojZBLzbMfaO3gr/EkgYZgfA=";
     };
   };
   opencode-bin = {
@@ -262,13 +262,13 @@
   };
   trzsz-ssh = {
     pname = "trzsz-ssh";
-    version = "v0.1.27";
+    version = "v0.1.28";
     src = fetchFromGitHub {
       owner = "trzsz";
       repo = "trzsz-ssh";
-      rev = "v0.1.27";
+      rev = "v0.1.28";
       fetchSubmodules = false;
-      sha256 = "sha256-wiObvHGSJdf8qXO1u7PvLdaQ1cvkLAgmQoGkw3hUMkQ=";
+      sha256 = "sha256-P4xVb0LTluIPwDckl+IZpEQkra/2Jy7GheX6vlSuFTs=";
     };
   };
 }

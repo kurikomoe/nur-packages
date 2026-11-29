@@ -340,12 +340,12 @@
             "name": null,
             "owner": "anomalyco",
             "repo": "opencode",
-            "rev": "v2.4.2",
-            "sha256": "sha256-9TZ2myisKUFQGFsydllTiJYgCaUJ7snL2nYYdUVronY=",
+            "rev": "v2.4.3",
+            "sha256": "sha256-pNxwS2rlG+P3513tUl2XojZBLzbMfaO3gr/EkgYZgfA=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.4.2"
+        "version": "v2.4.3"
     },
     "opencode-bin": {
         "cargoLock": null,
@@ -481,11 +481,11 @@
             "name": null,
             "owner": "trzsz",
             "repo": "trzsz-ssh",
-            "rev": "v0.1.27",
-            "sha256": "sha256-wiObvHGSJdf8qXO1u7PvLdaQ1cvkLAgmQoGkw3hUMkQ=",
+            "rev": "v0.1.28",
+            "sha256": "sha256-P4xVb0LTluIPwDckl+IZpEQkra/2Jy7GheX6vlSuFTs=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.1.27"
+        "version": "v0.1.28"
     }
 }
