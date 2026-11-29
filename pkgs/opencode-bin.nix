@@ -23,7 +23,7 @@ in
 
     sourceRoot = ".";
 
-    nativeBuildInputs = lib.optional stdenv.isLinux autoPatchelfHook;
+    nativeBuildInputs = lib.optional stdenv.hostPlatform.isLinux autoPatchelfHook;
 
     buildInputs = [];
 

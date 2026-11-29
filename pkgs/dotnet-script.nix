@@ -17,7 +17,7 @@ in
       [
         installShellFiles
       ]
-      ++ lib.optional stdenv.isLinux autoPatchelfHook;
+      ++ lib.optional stdenv.hostPlatform.isLinux autoPatchelfHook;
 
     buildInputs = [
       dotnet-runtime

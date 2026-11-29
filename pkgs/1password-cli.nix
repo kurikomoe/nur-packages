@@ -23,7 +23,7 @@ in
     inherit pname;
     inherit (res) version src;
 
-    nativeBuildInputs = [installShellFiles] ++ lib.optional stdenv.isLinux autoPatchelfHook;
+    nativeBuildInputs = [installShellFiles] ++ lib.optional stdenv.hostPlatform.isLinux autoPatchelfHook;
 
     buildInputs = [];
 
