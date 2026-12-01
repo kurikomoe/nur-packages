@@ -24,10 +24,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.332";
+    version = "2.1.334";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.332/linux-x64/claude";
-      sha256 = "sha256-ot8fQbsAJQmSkmQg0AY/ibEny4Gr3ShNvvuAxQ/x0CY=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-x64/claude";
+      sha256 = "sha256-OPibWszgxljNAUWttTsnvNJvoEbwaNhY8t+YyfBGewU=";
     };
   };
   codex = {
@@ -40,15 +40,15 @@
   };
   deploy-rs = {
     pname = "deploy-rs";
-    version = "1cec0527bd09074bbee6d4461900ce5d58267217";
+    version = "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3";
     src = fetchFromGitHub {
       owner = "serokell";
       repo = "deploy-rs";
-      rev = "1cec0527bd09074bbee6d4461900ce5d58267217";
+      rev = "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3";
       fetchSubmodules = false;
-      sha256 = "sha256-eINUtQW48bf9G3EYprthHMll8VDKxaXQP52TZFuwMmE=";
+      sha256 = "sha256-+6Ox2II8xsxBLgtvJ2i7Ho+6wB1tISVt3MfhS0BmlEA=";
     };
-    date = "2026-10-20";
+    date = "2026-12-01";
   };
   determinate = {
     pname = "determinate";
