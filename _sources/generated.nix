@@ -32,10 +32,10 @@
   };
   codex = {
     pname = "codex";
-    version = "0.172.0";
+    version = "0.173.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
-      sha256 = "sha256-QOFauXgwtxpkKktzKMpMMBvwteD6r+aKqm4alLBP8V8=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
+      sha256 = "sha256-09dSO2Ui/XQug5zrWFBiu4LhCN79pT9acyUWsBCSYic=";
     };
   };
   deploy-rs = {
@@ -52,13 +52,13 @@
   };
   determinate = {
     pname = "determinate";
-    version = "v3.24.3";
+    version = "v3.24.4";
     src = fetchFromGitHub {
       owner = "DeterminateSystems";
       repo = "nix-src";
-      rev = "v3.24.3";
+      rev = "v3.24.4";
       fetchSubmodules = false;
-      sha256 = "sha256-mZiNGyjdUVlfEvllLQKVK0ZbkxWIAC42jjERazi+lfU=";
+      sha256 = "sha256-YjEs/lbwu0rP/cKd1YO9vZ1Z7eoeqVhrYlkDcEWvycM=";
     };
   };
   devenv = {

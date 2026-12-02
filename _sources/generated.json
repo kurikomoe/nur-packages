@@ -52,11 +52,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-QOFauXgwtxpkKktzKMpMMBvwteD6r+aKqm4alLBP8V8=",
+            "sha256": "sha256-09dSO2Ui/XQug5zrWFBiu4LhCN79pT9acyUWsBCSYic=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.172.0/codex-package-x86_64-unknown-linux-musl.tar.zst"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-x86_64-unknown-linux-musl.tar.zst"
         },
-        "version": "0.172.0"
+        "version": "0.173.0"
     },
     "deploy-rs": {
         "cargoLock": null,
@@ -93,12 +93,12 @@
             "name": null,
             "owner": "DeterminateSystems",
             "repo": "nix-src",
-            "rev": "v3.24.3",
-            "sha256": "sha256-mZiNGyjdUVlfEvllLQKVK0ZbkxWIAC42jjERazi+lfU=",
+            "rev": "v3.24.4",
+            "sha256": "sha256-YjEs/lbwu0rP/cKd1YO9vZ1Z7eoeqVhrYlkDcEWvycM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v3.24.3"
+        "version": "v3.24.4"
     },
     "devenv": {
         "cargoLock": null,
