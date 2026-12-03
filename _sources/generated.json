@@ -37,11 +37,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-OPibWszgxljNAUWttTsnvNJvoEbwaNhY8t+YyfBGewU=",
+            "sha256": "sha256-XTQEFl284nmeUjdTYaNwQVHJJ82xx9K0LseEeqIfJto=",
             "type": "url",
-            "url": "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-x64/claude"
+            "url": "https://downloads.claude.ai/claude-code-releases/2.1.336/linux-x64/claude"
         },
-        "version": "2.1.334"
+        "version": "2.1.336"
     },
     "codex": {
         "cargoLock": null,
@@ -340,12 +340,12 @@
             "name": null,
             "owner": "anomalyco",
             "repo": "opencode",
-            "rev": "v2.4.3",
-            "sha256": "sha256-pNxwS2rlG+P3513tUl2XojZBLzbMfaO3gr/EkgYZgfA=",
+            "rev": "v2.4.4",
+            "sha256": "sha256-EmFXHFviCxOLNTcOCof6dlLUsSCjni2cu1Ecf21TR5g=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.4.3"
+        "version": "v2.4.4"
     },
     "opencode-bin": {
         "cargoLock": null,

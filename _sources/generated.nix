@@ -24,10 +24,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.334";
+    version = "2.1.336";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.334/linux-x64/claude";
-      sha256 = "sha256-OPibWszgxljNAUWttTsnvNJvoEbwaNhY8t+YyfBGewU=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.336/linux-x64/claude";
+      sha256 = "sha256-XTQEFl284nmeUjdTYaNwQVHJJ82xx9K0LseEeqIfJto=";
     };
   };
   codex = {
@@ -187,13 +187,13 @@
   };
   opencode = {
     pname = "opencode";
-    version = "v2.4.3";
+    version = "v2.4.4";
     src = fetchFromGitHub {
       owner = "anomalyco";
       repo = "opencode";
-      rev = "v2.4.3";
+      rev = "v2.4.4";
       fetchSubmodules = false;
-      sha256 = "sha256-pNxwS2rlG+P3513tUl2XojZBLzbMfaO3gr/EkgYZgfA=";
+      sha256 = "sha256-EmFXHFviCxOLNTcOCof6dlLUsSCjni2cu1Ecf21TR5g=";
     };
   };
   opencode-bin = {
