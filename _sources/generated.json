@@ -37,11 +37,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-XTQEFl284nmeUjdTYaNwQVHJJ82xx9K0LseEeqIfJto=",
+            "sha256": "sha256-4QL1dSAZZXR3oPOfnI7tK6t7+Z5q275L4Q+TmomQ4oI=",
             "type": "url",
-            "url": "https://downloads.claude.ai/claude-code-releases/2.1.336/linux-x64/claude"
+            "url": "https://downloads.claude.ai/claude-code-releases/2.1.337/linux-x64/claude"
         },
-        "version": "2.1.336"
+        "version": "2.1.337"
     },
     "codex": {
         "cargoLock": null,
@@ -52,11 +52,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-09dSO2Ui/XQug5zrWFBiu4LhCN79pT9acyUWsBCSYic=",
+            "sha256": "sha256-IWLTEWGyHKN+qFUjUxtAyFe27IqFGWqmF15Rd+9ndxA=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-x86_64-unknown-linux-musl.tar.zst"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-package-x86_64-unknown-linux-musl.tar.zst"
         },
-        "version": "0.173.0"
+        "version": "0.174.0"
     },
     "deploy-rs": {
         "cargoLock": null,
@@ -93,12 +93,12 @@
             "name": null,
             "owner": "DeterminateSystems",
             "repo": "nix-src",
-            "rev": "v3.24.4",
-            "sha256": "sha256-YjEs/lbwu0rP/cKd1YO9vZ1Z7eoeqVhrYlkDcEWvycM=",
+            "rev": "v3.24.5",
+            "sha256": "sha256-HB2kYCdgEQXPWHeJdBFsFGP/9HPs85H8c50cIILSI4E=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v3.24.4"
+        "version": "v3.24.5"
     },
     "devenv": {
         "cargoLock": null,
@@ -294,11 +294,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-z/Uajz+GUVrEBqoP3VnPdL01tOWkl/1A/djfkvo0+Rw=",
+            "sha256": "sha256-K06cdvv0Ax2YFBGTkSdjo9+df1qoL+jBoQ8/WOGWjt8=",
             "type": "url",
-            "url": "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_158.0.4370.45-1_amd64.deb"
+            "url": "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_158.0.4370.61-1_amd64.deb"
         },
-        "version": "158.0.4370.45"
+        "version": "158.0.4370.61"
     },
     "nsproxy-rs": {
         "cargoLock": {

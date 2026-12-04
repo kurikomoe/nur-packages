@@ -24,18 +24,18 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.336";
+    version = "2.1.337";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.336/linux-x64/claude";
-      sha256 = "sha256-XTQEFl284nmeUjdTYaNwQVHJJ82xx9K0LseEeqIfJto=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.337/linux-x64/claude";
+      sha256 = "sha256-4QL1dSAZZXR3oPOfnI7tK6t7+Z5q275L4Q+TmomQ4oI=";
     };
   };
   codex = {
     pname = "codex";
-    version = "0.173.0";
+    version = "0.174.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
-      sha256 = "sha256-09dSO2Ui/XQug5zrWFBiu4LhCN79pT9acyUWsBCSYic=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
+      sha256 = "sha256-IWLTEWGyHKN+qFUjUxtAyFe27IqFGWqmF15Rd+9ndxA=";
     };
   };
   deploy-rs = {
@@ -52,13 +52,13 @@
   };
   determinate = {
     pname = "determinate";
-    version = "v3.24.4";
+    version = "v3.24.5";
     src = fetchFromGitHub {
       owner = "DeterminateSystems";
       repo = "nix-src";
-      rev = "v3.24.4";
+      rev = "v3.24.5";
       fetchSubmodules = false;
-      sha256 = "sha256-YjEs/lbwu0rP/cKd1YO9vZ1Z7eoeqVhrYlkDcEWvycM=";
+      sha256 = "sha256-HB2kYCdgEQXPWHeJdBFsFGP/9HPs85H8c50cIILSI4E=";
     };
   };
   devenv = {
@@ -161,10 +161,10 @@
   };
   microsoft-edge = {
     pname = "microsoft-edge";
-    version = "158.0.4370.45";
+    version = "158.0.4370.61";
     src = fetchurl {
-      url = "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_158.0.4370.45-1_amd64.deb";
-      sha256 = "sha256-z/Uajz+GUVrEBqoP3VnPdL01tOWkl/1A/djfkvo0+Rw=";
+      url = "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_158.0.4370.61-1_amd64.deb";
+      sha256 = "sha256-K06cdvv0Ax2YFBGTkSdjo9+df1qoL+jBoQ8/WOGWjt8=";
     };
   };
   nsproxy-rs = {
