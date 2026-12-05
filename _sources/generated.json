@@ -60,7 +60,7 @@
     },
     "deploy-rs": {
         "cargoLock": null,
-        "date": "2026-12-01",
+        "date": "2026-12-04",
         "extract": null,
         "name": "deploy-rs",
         "passthru": null,
@@ -72,12 +72,12 @@
             "name": null,
             "owner": "serokell",
             "repo": "deploy-rs",
-            "rev": "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3",
-            "sha256": "sha256-+6Ox2II8xsxBLgtvJ2i7Ho+6wB1tISVt3MfhS0BmlEA=",
+            "rev": "34e1c5895f8bfd00e2dfb12548c0041407dce717",
+            "sha256": "sha256-ea7wYJkqFgqdr4+mw1XCdykljxRPCiLioTpwLPr5jXg=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3"
+        "version": "34e1c5895f8bfd00e2dfb12548c0041407dce717"
     },
     "determinate": {
         "cargoLock": null,
@@ -340,12 +340,12 @@
             "name": null,
             "owner": "anomalyco",
             "repo": "opencode",
-            "rev": "v2.4.4",
-            "sha256": "sha256-EmFXHFviCxOLNTcOCof6dlLUsSCjni2cu1Ecf21TR5g=",
+            "rev": "v2.4.5",
+            "sha256": "sha256-PnQXm5mhKi014TBzIMDoiueihZO8Sk7FoP2S3Vlqk44=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.4.4"
+        "version": "v2.4.5"
     },
     "opencode-bin": {
         "cargoLock": null,

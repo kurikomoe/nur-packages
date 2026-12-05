@@ -40,15 +40,15 @@
   };
   deploy-rs = {
     pname = "deploy-rs";
-    version = "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3";
+    version = "34e1c5895f8bfd00e2dfb12548c0041407dce717";
     src = fetchFromGitHub {
       owner = "serokell";
       repo = "deploy-rs";
-      rev = "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3";
+      rev = "34e1c5895f8bfd00e2dfb12548c0041407dce717";
       fetchSubmodules = false;
-      sha256 = "sha256-+6Ox2II8xsxBLgtvJ2i7Ho+6wB1tISVt3MfhS0BmlEA=";
+      sha256 = "sha256-ea7wYJkqFgqdr4+mw1XCdykljxRPCiLioTpwLPr5jXg=";
     };
-    date = "2026-12-01";
+    date = "2026-12-04";
   };
   determinate = {
     pname = "determinate";
@@ -187,13 +187,13 @@
   };
   opencode = {
     pname = "opencode";
-    version = "v2.4.4";
+    version = "v2.4.5";
     src = fetchFromGitHub {
       owner = "anomalyco";
       repo = "opencode";
-      rev = "v2.4.4";
+      rev = "v2.4.5";
       fetchSubmodules = false;
-      sha256 = "sha256-EmFXHFviCxOLNTcOCof6dlLUsSCjni2cu1Ecf21TR5g=";
+      sha256 = "sha256-PnQXm5mhKi014TBzIMDoiueihZO8Sk7FoP2S3Vlqk44=";
     };
   };
   opencode-bin = {
