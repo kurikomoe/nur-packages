@@ -460,12 +460,12 @@
             "name": null,
             "owner": "trzsz",
             "repo": "trzsz-go",
-            "rev": "v1.2.0",
-            "sha256": "sha256-CokZAXT61UKSsKnzE5mPMdAZecGX/8mgDkG4yDSat5M=",
+            "rev": "v1.2.1",
+            "sha256": "sha256-H5EhMDXmqln+daWoO2zSybj8NvyLhCow/eMRLK0Se5M=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.2.0"
+        "version": "v1.2.1"
     },
     "trzsz-ssh": {
         "cargoLock": null,
@@ -481,11 +481,11 @@
             "name": null,
             "owner": "trzsz",
             "repo": "trzsz-ssh",
-            "rev": "v0.1.28",
-            "sha256": "sha256-P4xVb0LTluIPwDckl+IZpEQkra/2Jy7GheX6vlSuFTs=",
+            "rev": "v0.1.29",
+            "sha256": "sha256-/C3YAb9ui824ICWpNyEotcK0T79EBdtwF7+nheyAO/E=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.1.28"
+        "version": "v0.1.29"
     }
 }

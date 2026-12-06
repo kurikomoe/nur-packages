@@ -37,7 +37,7 @@
         --set PATH ${lib.makeBinPath buildInputs}
     '';
 
-    vendorHash = "sha256-UFM3mkRLni0lDM/XGap8aOIIV1V8fYVVyQ4Au8zFPPs=";
+    vendorHash = "sha256-6Lklyt3A9KEMgxcCgpZEplO0XxrtEFvCzye71EfIeGc=";
     # latest vesion: https://github.com/trzsz/trzsz-ssh
   };
 
@@ -67,7 +67,7 @@
       done
     '';
 
-    vendorHash = "sha256-eqQ5PpHNLp2QebC6fZcVYT9hHAeXfM6GLiji4WzGSRQ=";
+    vendorHash = "sha256-dPJq/mygUX67APLQeEsuh6LIqzwfabsSwqthEkFM3ag=";
     # latest vesion: https://github.com/trzsz/trzsz-go
   };
 in {

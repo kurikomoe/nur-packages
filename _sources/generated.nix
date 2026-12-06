@@ -251,24 +251,24 @@
   };
   trzsz = {
     pname = "trzsz";
-    version = "v1.2.0";
+    version = "v1.2.1";
     src = fetchFromGitHub {
       owner = "trzsz";
       repo = "trzsz-go";
-      rev = "v1.2.0";
+      rev = "v1.2.1";
       fetchSubmodules = false;
-      sha256 = "sha256-CokZAXT61UKSsKnzE5mPMdAZecGX/8mgDkG4yDSat5M=";
+      sha256 = "sha256-H5EhMDXmqln+daWoO2zSybj8NvyLhCow/eMRLK0Se5M=";
     };
   };
   trzsz-ssh = {
     pname = "trzsz-ssh";
-    version = "v0.1.28";
+    version = "v0.1.29";
     src = fetchFromGitHub {
       owner = "trzsz";
       repo = "trzsz-ssh";
-      rev = "v0.1.28";
+      rev = "v0.1.29";
       fetchSubmodules = false;
-      sha256 = "sha256-P4xVb0LTluIPwDckl+IZpEQkra/2Jy7GheX6vlSuFTs=";
+      sha256 = "sha256-/C3YAb9ui824ICWpNyEotcK0T79EBdtwF7+nheyAO/E=";
     };
   };
 }
