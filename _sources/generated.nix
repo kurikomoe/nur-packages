@@ -24,10 +24,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.337";
+    version = "2.1.339";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.337/linux-x64/claude";
-      sha256 = "sha256-4QL1dSAZZXR3oPOfnI7tK6t7+Z5q275L4Q+TmomQ4oI=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.339/linux-x64/claude";
+      sha256 = "sha256-11oY0kEK2eSXWAOs+QE13vdF+iWmdrr4Q4cmXoIlS/4=";
     };
   };
   codex = {
