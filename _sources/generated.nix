@@ -16,18 +16,18 @@
   };
   cc-switch-cli = {
     pname = "cc-switch-cli";
-    version = "5.11.4";
+    version = "5.12.1";
     src = fetchurl {
-      url = "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.11.4/cc-switch-cli-v5.11.4-linux-x64-musl.tar.gz";
-      sha256 = "sha256-AnqMaLHuhRI+3pZr504bCOv7K5niVJ41wbwma6n6MZE=";
+      url = "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-x64-musl.tar.gz";
+      sha256 = "sha256-iIw1bZ3FfMW9b5uXhbPATJEJcKsHsShGBPFd61Fr0YI=";
     };
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.339";
+    version = "2.1.340";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.339/linux-x64/claude";
-      sha256 = "sha256-11oY0kEK2eSXWAOs+QE13vdF+iWmdrr4Q4cmXoIlS/4=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.340/linux-x64/claude";
+      sha256 = "sha256-y7VGbFgPDQ2/9nFXHrohWGdzbUOvjnuJREb9Q5OqxbQ=";
     };
   };
   codex = {
@@ -187,13 +187,13 @@
   };
   opencode = {
     pname = "opencode";
-    version = "v2.4.5";
+    version = "v2.4.6";
     src = fetchFromGitHub {
       owner = "anomalyco";
       repo = "opencode";
-      rev = "v2.4.5";
+      rev = "v2.4.6";
       fetchSubmodules = false;
-      sha256 = "sha256-PnQXm5mhKi014TBzIMDoiueihZO8Sk7FoP2S3Vlqk44=";
+      sha256 = "sha256-u/JtO1RytUbGYOaUImBDfVro8cAyxd5Crcr5tAmgxk0=";
     };
   };
   opencode-bin = {
