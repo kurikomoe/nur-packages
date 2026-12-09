@@ -24,18 +24,18 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.340";
+    version = "2.1.341";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.340/linux-x64/claude";
-      sha256 = "sha256-y7VGbFgPDQ2/9nFXHrohWGdzbUOvjnuJREb9Q5OqxbQ=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.341/linux-x64/claude";
+      sha256 = "sha256-ftV1k3QkdE4kTxZWDXFDjB9Od/PRSHsk0VPSdQ60uqo=";
     };
   };
   codex = {
     pname = "codex";
-    version = "0.174.0";
+    version = "0.175.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
-      sha256 = "sha256-IWLTEWGyHKN+qFUjUxtAyFe27IqFGWqmF15Rd+9ndxA=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
+      sha256 = "sha256-G+NMRDKckasL0p4hioA1JEvJdxLRrG5t1oWazzWsNJ0=";
     };
   };
   deploy-rs = {
@@ -187,13 +187,13 @@
   };
   opencode = {
     pname = "opencode";
-    version = "v2.4.6";
+    version = "v2.5.1";
     src = fetchFromGitHub {
       owner = "anomalyco";
       repo = "opencode";
-      rev = "v2.4.6";
+      rev = "v2.5.1";
       fetchSubmodules = false;
-      sha256 = "sha256-u/JtO1RytUbGYOaUImBDfVro8cAyxd5Crcr5tAmgxk0=";
+      sha256 = "sha256-X+eH+8sXI22E69d5zDWLtISmPag/T/32Q8qt7euEM2c=";
     };
   };
   opencode-bin = {
