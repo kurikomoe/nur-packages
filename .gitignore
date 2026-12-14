@@ -4,6 +4,7 @@ MEMORY.md
 .output/
 .refs/
 .temp/
+.memsearch/
 @temp/
 refs/
 

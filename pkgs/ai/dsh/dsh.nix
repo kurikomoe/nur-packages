@@ -7,6 +7,7 @@
   autoPatchelfHook,
   stdenv,
   makeWrapper,
+  zlib,
   ...
 }: let
   res = sources.dsh;
@@ -20,7 +21,10 @@ in
     dontNpmBuild = true;
 
     nativeBuildInputs = [autoPatchelfHook makeWrapper];
-    buildInputs = [stdenv.cc.cc.lib];
+    # zlib: @deepseek-ai/libreoffice-kit-linux-x64-glibc (pulled in by
+    # dsh-office-kit since dsh 0.3.0) ships a prebuilt `bin/dsoffice` that
+    # links libz.so.1; autoPatchelfHook needs it to patch the RPATH.
+    buildInputs = [stdenv.cc.cc.lib zlib];
 
     # The npm release already contains compiled JavaScript. Its development
     # dependencies and repository-only lifecycle scripts are not shipped.
