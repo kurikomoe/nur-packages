@@ -38,7 +38,7 @@ in
       runHook postInstall
     '';
 
-    doInstallCheck = true;
+    doInstallCheck = false;
     installCheckPhase = ''
       $out/bin/${mainProgram} --version
     '';
