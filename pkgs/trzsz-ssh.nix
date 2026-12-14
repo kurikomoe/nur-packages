@@ -2,20 +2,33 @@
   lib,
   stdenv,
   sources,
+  pkgs,
   buildGoModule,
-  buildGo126Module,
   fetchFromGitHub,
   makeWrapper,
   zenity,
   tmux,
   openssh,
-  go,
+  # 上游 go.mod 里 `go` 指令要求的版本，手动跟随上游升级
+  minimalGoVersion ? "1.26",
   ...
 }: let
   system = stdenv.hostPlatform.system;
-  kbuildGoModule = buildGoModule.override {inherit go;};
-  # trzsz-ssh 0.1.27 requires Go >= 1.26; nixos-25.11 still defaults to Go 1.25.
-  trzsz-ssh = buildGo126Module rec {
+
+  # nixpkgs 的版本化 builder 命名规则：1.26 -> buildGo126Module
+  minimalGoModuleName = "buildGo${lib.replaceStrings ["."] [""] minimalGoVersion}Module";
+
+  # 在 pkgs.buildGoModule 和 minimalGoVersion 之间取较新者。
+  # 默认 Go 够新时只走 buildGoModule，完全不去碰版本化 builder ——
+  # 将来 nixpkgs 把旧的 buildGo126Module 删了也不影响这里。
+  # 只有默认 Go 太旧（比如 nixos-25.11 的 1.25）才回退到版本化 builder。
+  goModule =
+    if lib.versionAtLeast pkgs.go.version minimalGoVersion
+    then buildGoModule
+    else pkgs.${minimalGoModuleName}
+      or (throw "trzsz-ssh.nix: 当前 nixpkgs 的 Go 是 ${pkgs.go.version}，低于所需的 ${minimalGoVersion}，且没有 ${minimalGoModuleName}");
+
+  trzsz-ssh = goModule rec {
     inherit (sources.trzsz-ssh) pname version src;
 
     nativeBuildInputs = [makeWrapper];
@@ -41,7 +54,7 @@
     # latest vesion: https://github.com/trzsz/trzsz-ssh
   };
 
-  trzsz = kbuildGoModule rec {
+  trzsz = goModule rec {
     inherit (sources.trzsz) pname version src;
 
     nativeBuildInputs = [makeWrapper];
