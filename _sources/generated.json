@@ -37,11 +37,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-t2377RtzdRpUhbuNROoVMlhUkJrIIBCncUO2IQwiDQY=",
+            "sha256": "sha256-Tk7qmUym62hKwWG4l+GHGqKG2QC1fNegqBPJbNw5T7k=",
             "type": "url",
-            "url": "https://downloads.claude.ai/claude-code-releases/2.1.346/linux-x64/claude"
+            "url": "https://downloads.claude.ai/claude-code-releases/2.1.347/linux-x64/claude"
         },
-        "version": "2.1.346"
+        "version": "2.1.347"
     },
     "codex": {
         "cargoLock": null,
@@ -60,7 +60,7 @@
     },
     "deploy-rs": {
         "cargoLock": null,
-        "date": "2026-12-10",
+        "date": "2026-12-14",
         "extract": null,
         "name": "deploy-rs",
         "passthru": null,
@@ -72,12 +72,12 @@
             "name": null,
             "owner": "serokell",
             "repo": "deploy-rs",
-            "rev": "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a",
-            "sha256": "sha256-qXGanHYAkL9Jrm1B95Objemsn1XQRIwNNgLMizboyeM=",
+            "rev": "0dda8bf218e333833cb7490fab343f86c5e26237",
+            "sha256": "sha256-KFW8PbTm27l0LlIF98I5TprjrFcnWW5trr3DjbMG04U=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a"
+        "version": "0dda8bf218e333833cb7490fab343f86c5e26237"
     },
     "devenv": {
         "cargoLock": null,
@@ -144,11 +144,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-4bhWtaAlYDx+F6Z1z/jiDBGSuLBcH1iHCpKCz4rJ7j8=",
+            "sha256": "sha256-6nYyzlDeVy1Vq9JMo0coegTRHIswJRQKPmUoHtK89Dk=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.1.tgz"
+            "url": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.2.tgz"
         },
-        "version": "0.3.0-rc.1"
+        "version": "0.3.0-rc.2"
     },
     "dsh-tui": {
         "cargoLock": null,
@@ -406,7 +406,7 @@
     },
     "tgt": {
         "cargoLock": null,
-        "date": "2026-11-10",
+        "date": "2026-12-14",
         "extract": null,
         "name": "tgt",
         "passthru": null,
@@ -418,12 +418,12 @@
             "name": null,
             "owner": "FedericoBruzzone",
             "repo": "tgt",
-            "rev": "88c13248b75d380782c8f22ab32234d6a0362c22",
-            "sha256": "sha256-ZdAWwq4OGOlk881/2HSHEasxZp4orwqyTTT0zwCfcc4=",
+            "rev": "22bf9aa323b55f0ccc3db8a175cb7cfaee3448b4",
+            "sha256": "sha256-HM4ldF7eiEvgDSat0eihPrz0M7yq5KlZGDlpIToFrFA=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "88c13248b75d380782c8f22ab32234d6a0362c22"
+        "version": "22bf9aa323b55f0ccc3db8a175cb7cfaee3448b4"
     },
     "trzsz": {
         "cargoLock": null,

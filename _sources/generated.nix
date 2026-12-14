@@ -24,10 +24,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.346";
+    version = "2.1.347";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.346/linux-x64/claude";
-      sha256 = "sha256-t2377RtzdRpUhbuNROoVMlhUkJrIIBCncUO2IQwiDQY=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.347/linux-x64/claude";
+      sha256 = "sha256-Tk7qmUym62hKwWG4l+GHGqKG2QC1fNegqBPJbNw5T7k=";
     };
   };
   codex = {
@@ -40,15 +40,15 @@
   };
   deploy-rs = {
     pname = "deploy-rs";
-    version = "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a";
+    version = "0dda8bf218e333833cb7490fab343f86c5e26237";
     src = fetchFromGitHub {
       owner = "serokell";
       repo = "deploy-rs";
-      rev = "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a";
+      rev = "0dda8bf218e333833cb7490fab343f86c5e26237";
       fetchSubmodules = false;
-      sha256 = "sha256-qXGanHYAkL9Jrm1B95Objemsn1XQRIwNNgLMizboyeM=";
+      sha256 = "sha256-KFW8PbTm27l0LlIF98I5TprjrFcnWW5trr3DjbMG04U=";
     };
-    date = "2026-12-10";
+    date = "2026-12-14";
   };
   devenv = {
     pname = "devenv";
@@ -82,10 +82,10 @@
   };
   dsh = {
     pname = "dsh";
-    version = "0.3.0-rc.1";
+    version = "0.3.0-rc.2";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.1.tgz";
-      sha256 = "sha256-4bhWtaAlYDx+F6Z1z/jiDBGSuLBcH1iHCpKCz4rJ7j8=";
+      url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.2.tgz";
+      sha256 = "sha256-6nYyzlDeVy1Vq9JMo0coegTRHIswJRQKPmUoHtK89Dk=";
     };
   };
   dsh-tui = {
@@ -228,15 +228,15 @@
   };
   tgt = {
     pname = "tgt";
-    version = "88c13248b75d380782c8f22ab32234d6a0362c22";
+    version = "22bf9aa323b55f0ccc3db8a175cb7cfaee3448b4";
     src = fetchFromGitHub {
       owner = "FedericoBruzzone";
       repo = "tgt";
-      rev = "88c13248b75d380782c8f22ab32234d6a0362c22";
+      rev = "22bf9aa323b55f0ccc3db8a175cb7cfaee3448b4";
       fetchSubmodules = false;
-      sha256 = "sha256-ZdAWwq4OGOlk881/2HSHEasxZp4orwqyTTT0zwCfcc4=";
+      sha256 = "sha256-HM4ldF7eiEvgDSat0eihPrz0M7yq5KlZGDlpIToFrFA=";
     };
-    date = "2026-11-10";
+    date = "2026-12-14";
   };
   trzsz = {
     pname = "trzsz";
