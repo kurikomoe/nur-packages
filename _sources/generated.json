@@ -7,11 +7,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-8vzb3VEV3LUbY+W5nrDnk/ZqEP5sZ27BC29IAWpISsc=",
+            "sha256": "sha256-FZMuZKEAhcE/3bY1xhvi8isl/FtRvccihJek9XdjbYs=",
             "type": "tarball",
-            "url": "https://cache.agilebits.com/dist/1P/op2/pkg/v2.41.1/op_linux_amd64_v2.41.1.zip"
+            "url": "https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_linux_amd64_v2.43.0.zip"
         },
-        "version": "2.41.1"
+        "version": "2.43.0"
     },
     "cc-switch-cli": {
         "cargoLock": null,
@@ -22,11 +22,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-iIw1bZ3FfMW9b5uXhbPATJEJcKsHsShGBPFd61Fr0YI=",
+            "sha256": "sha256-q3RF/XH/8PYaUjVuh/GY1fGqq22m3Sjq+cx/aBGLz3E=",
             "type": "url",
-            "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-x64-musl.tar.gz"
+            "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-linux-x64-musl.tar.gz"
         },
-        "version": "5.12.1"
+        "version": "5.13.0"
     },
     "claude-code": {
         "cargoLock": null,
@@ -37,11 +37,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-ftV1k3QkdE4kTxZWDXFDjB9Od/PRSHsk0VPSdQ60uqo=",
+            "sha256": "sha256-t2377RtzdRpUhbuNROoVMlhUkJrIIBCncUO2IQwiDQY=",
             "type": "url",
-            "url": "https://downloads.claude.ai/claude-code-releases/2.1.341/linux-x64/claude"
+            "url": "https://downloads.claude.ai/claude-code-releases/2.1.346/linux-x64/claude"
         },
-        "version": "2.1.341"
+        "version": "2.1.346"
     },
     "codex": {
         "cargoLock": null,
@@ -52,15 +52,15 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-G+NMRDKckasL0p4hioA1JEvJdxLRrG5t1oWazzWsNJ0=",
+            "sha256": "sha256-2ufKR/nNKDXE5tfI+E2Pnc82M7Ti9V93KXxA13CM1ls=",
             "type": "url",
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-package-x86_64-unknown-linux-musl.tar.zst"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-package-x86_64-unknown-linux-musl.tar.zst"
         },
-        "version": "0.175.0"
+        "version": "0.177.4"
     },
     "deploy-rs": {
         "cargoLock": null,
-        "date": "2026-12-04",
+        "date": "2026-12-10",
         "extract": null,
         "name": "deploy-rs",
         "passthru": null,
@@ -72,33 +72,12 @@
             "name": null,
             "owner": "serokell",
             "repo": "deploy-rs",
-            "rev": "34e1c5895f8bfd00e2dfb12548c0041407dce717",
-            "sha256": "sha256-ea7wYJkqFgqdr4+mw1XCdykljxRPCiLioTpwLPr5jXg=",
+            "rev": "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a",
+            "sha256": "sha256-qXGanHYAkL9Jrm1B95Objemsn1XQRIwNNgLMizboyeM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "34e1c5895f8bfd00e2dfb12548c0041407dce717"
-    },
-    "determinate": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "determinate",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "DeterminateSystems",
-            "repo": "nix-src",
-            "rev": "v3.24.5",
-            "sha256": "sha256-HB2kYCdgEQXPWHeJdBFsFGP/9HPs85H8c50cIILSI4E=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "v3.24.5"
+        "version": "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a"
     },
     "devenv": {
         "cargoLock": null,
@@ -165,11 +144,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Z9paPEWPRs0njg7satDjpE6Z/RMIfG8RobNiJokApSw=",
+            "sha256": "sha256-4bhWtaAlYDx+F6Z1z/jiDBGSuLBcH1iHCpKCz4rJ7j8=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.2.2-rc.5.tgz"
+            "url": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.1.tgz"
         },
-        "version": "0.2.2-rc.5"
+        "version": "0.3.0-rc.1"
     },
     "dsh-tui": {
         "cargoLock": null,
@@ -180,11 +159,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-8ompSAXU4jPGT/X6o749wvNlJYG/c/D5Bhguw6dEm6M=",
+            "sha256": "sha256-+o/8lolzHBQBnUzqlEK/V2JOga+Q+mBBvuGA9GUTWw0=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.20.2.tgz"
+            "url": "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.21.2.tgz"
         },
-        "version": "0.20.2"
+        "version": "0.21.2"
     },
     "font-firacode": {
         "cargoLock": null,
@@ -294,11 +273,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-K06cdvv0Ax2YFBGTkSdjo9+df1qoL+jBoQ8/WOGWjt8=",
+            "sha256": "sha256-h5XOYLgSW12cjYqaLodVP5/ukj3oIx/y6sui9CPyFLs=",
             "type": "url",
-            "url": "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_158.0.4370.61-1_amd64.deb"
+            "url": "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_159.0.4402.55-1_amd64.deb"
         },
-        "version": "158.0.4370.61"
+        "version": "159.0.4402.55"
     },
     "nsproxy-rs": {
         "cargoLock": {

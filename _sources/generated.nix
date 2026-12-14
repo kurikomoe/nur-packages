@@ -8,58 +8,47 @@
 {
   "1password-cli-linux" = {
     pname = "1password-cli-linux";
-    version = "2.41.1";
+    version = "2.43.0";
     src = fetchTarball {
-      url = "https://cache.agilebits.com/dist/1P/op2/pkg/v2.41.1/op_linux_amd64_v2.41.1.zip";
-      sha256 = "sha256-8vzb3VEV3LUbY+W5nrDnk/ZqEP5sZ27BC29IAWpISsc=";
+      url = "https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_linux_amd64_v2.43.0.zip";
+      sha256 = "sha256-FZMuZKEAhcE/3bY1xhvi8isl/FtRvccihJek9XdjbYs=";
     };
   };
   cc-switch-cli = {
     pname = "cc-switch-cli";
-    version = "5.12.1";
+    version = "5.13.0";
     src = fetchurl {
-      url = "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-x64-musl.tar.gz";
-      sha256 = "sha256-iIw1bZ3FfMW9b5uXhbPATJEJcKsHsShGBPFd61Fr0YI=";
+      url = "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-linux-x64-musl.tar.gz";
+      sha256 = "sha256-q3RF/XH/8PYaUjVuh/GY1fGqq22m3Sjq+cx/aBGLz3E=";
     };
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.341";
+    version = "2.1.346";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.341/linux-x64/claude";
-      sha256 = "sha256-ftV1k3QkdE4kTxZWDXFDjB9Od/PRSHsk0VPSdQ60uqo=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.346/linux-x64/claude";
+      sha256 = "sha256-t2377RtzdRpUhbuNROoVMlhUkJrIIBCncUO2IQwiDQY=";
     };
   };
   codex = {
     pname = "codex";
-    version = "0.175.0";
+    version = "0.177.4";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
-      sha256 = "sha256-G+NMRDKckasL0p4hioA1JEvJdxLRrG5t1oWazzWsNJ0=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-package-x86_64-unknown-linux-musl.tar.zst";
+      sha256 = "sha256-2ufKR/nNKDXE5tfI+E2Pnc82M7Ti9V93KXxA13CM1ls=";
     };
   };
   deploy-rs = {
     pname = "deploy-rs";
-    version = "34e1c5895f8bfd00e2dfb12548c0041407dce717";
+    version = "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a";
     src = fetchFromGitHub {
       owner = "serokell";
       repo = "deploy-rs";
-      rev = "34e1c5895f8bfd00e2dfb12548c0041407dce717";
+      rev = "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a";
       fetchSubmodules = false;
-      sha256 = "sha256-ea7wYJkqFgqdr4+mw1XCdykljxRPCiLioTpwLPr5jXg=";
+      sha256 = "sha256-qXGanHYAkL9Jrm1B95Objemsn1XQRIwNNgLMizboyeM=";
     };
-    date = "2026-12-04";
-  };
-  determinate = {
-    pname = "determinate";
-    version = "v3.24.5";
-    src = fetchFromGitHub {
-      owner = "DeterminateSystems";
-      repo = "nix-src";
-      rev = "v3.24.5";
-      fetchSubmodules = false;
-      sha256 = "sha256-HB2kYCdgEQXPWHeJdBFsFGP/9HPs85H8c50cIILSI4E=";
-    };
+    date = "2026-12-10";
   };
   devenv = {
     pname = "devenv";
@@ -93,18 +82,18 @@
   };
   dsh = {
     pname = "dsh";
-    version = "0.2.2-rc.5";
+    version = "0.3.0-rc.1";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.2.2-rc.5.tgz";
-      sha256 = "sha256-Z9paPEWPRs0njg7satDjpE6Z/RMIfG8RobNiJokApSw=";
+      url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.1.tgz";
+      sha256 = "sha256-4bhWtaAlYDx+F6Z1z/jiDBGSuLBcH1iHCpKCz4rJ7j8=";
     };
   };
   dsh-tui = {
     pname = "dsh-tui";
-    version = "0.20.2";
+    version = "0.21.2";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.20.2.tgz";
-      sha256 = "sha256-8ompSAXU4jPGT/X6o749wvNlJYG/c/D5Bhguw6dEm6M=";
+      url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.21.2.tgz";
+      sha256 = "sha256-+o/8lolzHBQBnUzqlEK/V2JOga+Q+mBBvuGA9GUTWw0=";
     };
   };
   font-firacode = {
@@ -161,10 +150,10 @@
   };
   microsoft-edge = {
     pname = "microsoft-edge";
-    version = "158.0.4370.61";
+    version = "159.0.4402.55";
     src = fetchurl {
-      url = "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_158.0.4370.61-1_amd64.deb";
-      sha256 = "sha256-K06cdvv0Ax2YFBGTkSdjo9+df1qoL+jBoQ8/WOGWjt8=";
+      url = "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_159.0.4402.55-1_amd64.deb";
+      sha256 = "sha256-h5XOYLgSW12cjYqaLodVP5/ukj3oIx/y6sui9CPyFLs=";
     };
   };
   nsproxy-rs = {
