@@ -24,18 +24,18 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.347";
+    version = "2.1.348";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.347/linux-x64/claude";
-      sha256 = "sha256-Tk7qmUym62hKwWG4l+GHGqKG2QC1fNegqBPJbNw5T7k=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.348/linux-x64/claude";
+      sha256 = "sha256-S52RxDn+YTZ9BseXqJSlmDi4K4s4FCVmA2HPBM/MUlc=";
     };
   };
   codex = {
     pname = "codex";
-    version = "0.177.4";
+    version = "0.178.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-package-x86_64-unknown-linux-musl.tar.zst";
-      sha256 = "sha256-2ufKR/nNKDXE5tfI+E2Pnc82M7Ti9V93KXxA13CM1ls=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
+      sha256 = "sha256-PaBUWgarzoRdbU+hPR7znjBavyQ9CQbwRrN3cZgMcOg=";
     };
   };
   deploy-rs = {
@@ -90,10 +90,10 @@
   };
   dsh-tui = {
     pname = "dsh-tui";
-    version = "0.21.2";
+    version = "0.21.3";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.21.2.tgz";
-      sha256 = "sha256-+o/8lolzHBQBnUzqlEK/V2JOga+Q+mBBvuGA9GUTWw0=";
+      url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.21.3.tgz";
+      sha256 = "sha256-rud7ggWBPOsphvclTxnDlACyfXgit5ovJbBLfsYVb7Q=";
     };
   };
   font-firacode = {
@@ -228,15 +228,15 @@
   };
   tgt = {
     pname = "tgt";
-    version = "22bf9aa323b55f0ccc3db8a175cb7cfaee3448b4";
+    version = "fb443d8f7803a2f7f0acc783460d5b2140a5ebe4";
     src = fetchFromGitHub {
       owner = "FedericoBruzzone";
       repo = "tgt";
-      rev = "22bf9aa323b55f0ccc3db8a175cb7cfaee3448b4";
+      rev = "fb443d8f7803a2f7f0acc783460d5b2140a5ebe4";
       fetchSubmodules = false;
-      sha256 = "sha256-HM4ldF7eiEvgDSat0eihPrz0M7yq5KlZGDlpIToFrFA=";
+      sha256 = "sha256-rYG2z85PNND2HOoGEsVUIYwJIAgv3m+Z4UMjxVb0b24=";
     };
-    date = "2026-12-14";
+    date = "2026-12-15";
   };
   trzsz = {
     pname = "trzsz";
