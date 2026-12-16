@@ -37,11 +37,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-S52RxDn+YTZ9BseXqJSlmDi4K4s4FCVmA2HPBM/MUlc=",
+            "sha256": "sha256-CXK8ZAHGdgSaXPE+mfozG0GFuW2VO9PkLqjg8rqYcD8=",
             "type": "url",
-            "url": "https://downloads.claude.ai/claude-code-releases/2.1.348/linux-x64/claude"
+            "url": "https://downloads.claude.ai/claude-code-releases/2.1.350/linux-x64/claude"
         },
-        "version": "2.1.348"
+        "version": "2.1.350"
     },
     "codex": {
         "cargoLock": null,
@@ -144,11 +144,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-6nYyzlDeVy1Vq9JMo0coegTRHIswJRQKPmUoHtK89Dk=",
+            "sha256": "sha256-GitSXViSoaXHZVjRXRzFmbLa48T+UmbicXLD0V3ce40=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.2.tgz"
+            "url": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.3.tgz"
         },
-        "version": "0.3.0-rc.2"
+        "version": "0.3.0-rc.3"
     },
     "dsh-tui": {
         "cargoLock": null,
