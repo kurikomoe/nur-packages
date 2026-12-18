@@ -24,18 +24,18 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.350";
+    version = "2.1.353";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.350/linux-x64/claude";
-      sha256 = "sha256-CXK8ZAHGdgSaXPE+mfozG0GFuW2VO9PkLqjg8rqYcD8=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.353/linux-x64/claude";
+      sha256 = "sha256-bIu/QfaTYuhKtiv8JhzW0ZHejIwAT+TEqTd05MCN85k=";
     };
   };
   codex = {
     pname = "codex";
-    version = "0.178.0";
+    version = "0.179.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
-      sha256 = "sha256-PaBUWgarzoRdbU+hPR7znjBavyQ9CQbwRrN3cZgMcOg=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
+      sha256 = "sha256-2vAqw0F3XH8IBI03Dqf2XXyfrqxPa4iCelz1vVen4ck=";
     };
   };
   deploy-rs = {
@@ -82,10 +82,10 @@
   };
   dsh = {
     pname = "dsh";
-    version = "0.3.0-rc.3";
+    version = "0.3.0-rc.4";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.3.tgz";
-      sha256 = "sha256-GitSXViSoaXHZVjRXRzFmbLa48T+UmbicXLD0V3ce40=";
+      url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.4.tgz";
+      sha256 = "sha256-tPsdRBoiSa0Pv9rb5Dli3JNh7JAYaSG5yOk9YVrOg4I=";
     };
   };
   dsh-tui = {
@@ -150,10 +150,10 @@
   };
   microsoft-edge = {
     pname = "microsoft-edge";
-    version = "159.0.4402.55";
+    version = "159.0.4402.70";
     src = fetchurl {
-      url = "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_159.0.4402.55-1_amd64.deb";
-      sha256 = "sha256-h5XOYLgSW12cjYqaLodVP5/ukj3oIx/y6sui9CPyFLs=";
+      url = "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_159.0.4402.70-1_amd64.deb";
+      sha256 = "sha256-lZysiYkJj3tMMDGJ/9PF1D7luHtBKXn39eP8GvDop0I=";
     };
   };
   nsproxy-rs = {
@@ -176,13 +176,13 @@
   };
   opencode = {
     pname = "opencode";
-    version = "v2.5.1";
+    version = "v2.6.4";
     src = fetchFromGitHub {
       owner = "anomalyco";
       repo = "opencode";
-      rev = "v2.5.1";
+      rev = "v2.6.4";
       fetchSubmodules = false;
-      sha256 = "sha256-X+eH+8sXI22E69d5zDWLtISmPag/T/32Q8qt7euEM2c=";
+      sha256 = "sha256-ZEY9ArUsUh+R+3W0oa65towQKpy74sgEuyYpKpNsfmc=";
     };
   };
   opencode-bin = {
