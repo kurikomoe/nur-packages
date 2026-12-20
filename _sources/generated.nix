@@ -150,10 +150,10 @@
   };
   microsoft-edge = {
     pname = "microsoft-edge";
-    version = "159.0.4402.70";
+    version = "159.0.4402.72";
     src = fetchurl {
-      url = "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_159.0.4402.70-1_amd64.deb";
-      sha256 = "sha256-lZysiYkJj3tMMDGJ/9PF1D7luHtBKXn39eP8GvDop0I=";
+      url = "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_159.0.4402.72-1_amd64.deb";
+      sha256 = "sha256-HLb/Q9a7nLOINTobyQWgTHWLyyKoKq5ufxzvXtjhWeo=";
     };
   };
   nsproxy-rs = {
@@ -176,13 +176,13 @@
   };
   opencode = {
     pname = "opencode";
-    version = "v2.6.4";
+    version = "v2.6.7";
     src = fetchFromGitHub {
       owner = "anomalyco";
       repo = "opencode";
-      rev = "v2.6.4";
+      rev = "v2.6.7";
       fetchSubmodules = false;
-      sha256 = "sha256-ZEY9ArUsUh+R+3W0oa65towQKpy74sgEuyYpKpNsfmc=";
+      sha256 = "sha256-xudAQFYhpffHLRz/04Vb7CMYLFA4a7flJibnkuU5SUk=";
     };
   };
   opencode-bin = {
