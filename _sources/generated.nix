@@ -24,10 +24,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.353";
+    version = "2.1.354";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.353/linux-x64/claude";
-      sha256 = "sha256-bIu/QfaTYuhKtiv8JhzW0ZHejIwAT+TEqTd05MCN85k=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.354/linux-x64/claude";
+      sha256 = "sha256-kN5PMn45t1DZWS9cUlSzmPQ7XbxvqpHcaItwBpZu1+U=";
     };
   };
   codex = {
@@ -228,15 +228,15 @@
   };
   tgt = {
     pname = "tgt";
-    version = "fb443d8f7803a2f7f0acc783460d5b2140a5ebe4";
+    version = "5b1fbcc89eb5531e108f5c363ca5c083d54c7fc9";
     src = fetchFromGitHub {
       owner = "FedericoBruzzone";
       repo = "tgt";
-      rev = "fb443d8f7803a2f7f0acc783460d5b2140a5ebe4";
+      rev = "5b1fbcc89eb5531e108f5c363ca5c083d54c7fc9";
       fetchSubmodules = false;
-      sha256 = "sha256-rYG2z85PNND2HOoGEsVUIYwJIAgv3m+Z4UMjxVb0b24=";
+      sha256 = "sha256-mng50aNs0BHgIC6eqrZ/CS0SSpwtuZ2/n4r1feW0W/U=";
     };
-    date = "2026-12-15";
+    date = "2026-12-21";
   };
   trzsz = {
     pname = "trzsz";

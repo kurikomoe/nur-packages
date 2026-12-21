@@ -37,11 +37,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-bIu/QfaTYuhKtiv8JhzW0ZHejIwAT+TEqTd05MCN85k=",
+            "sha256": "sha256-kN5PMn45t1DZWS9cUlSzmPQ7XbxvqpHcaItwBpZu1+U=",
             "type": "url",
-            "url": "https://downloads.claude.ai/claude-code-releases/2.1.353/linux-x64/claude"
+            "url": "https://downloads.claude.ai/claude-code-releases/2.1.354/linux-x64/claude"
         },
-        "version": "2.1.353"
+        "version": "2.1.354"
     },
     "codex": {
         "cargoLock": null,
@@ -406,7 +406,7 @@
     },
     "tgt": {
         "cargoLock": null,
-        "date": "2026-12-15",
+        "date": "2026-12-21",
         "extract": null,
         "name": "tgt",
         "passthru": null,
@@ -418,12 +418,12 @@
             "name": null,
             "owner": "FedericoBruzzone",
             "repo": "tgt",
-            "rev": "fb443d8f7803a2f7f0acc783460d5b2140a5ebe4",
-            "sha256": "sha256-rYG2z85PNND2HOoGEsVUIYwJIAgv3m+Z4UMjxVb0b24=",
+            "rev": "5b1fbcc89eb5531e108f5c363ca5c083d54c7fc9",
+            "sha256": "sha256-mng50aNs0BHgIC6eqrZ/CS0SSpwtuZ2/n4r1feW0W/U=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "fb443d8f7803a2f7f0acc783460d5b2140a5ebe4"
+        "version": "5b1fbcc89eb5531e108f5c363ca5c083d54c7fc9"
     },
     "trzsz": {
         "cargoLock": null,
