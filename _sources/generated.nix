@@ -8,10 +8,10 @@
 {
   "1password-cli-linux" = {
     pname = "1password-cli-linux";
-    version = "2.43.0";
+    version = "2.44.0";
     src = fetchTarball {
-      url = "https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_linux_amd64_v2.43.0.zip";
-      sha256 = "sha256-FZMuZKEAhcE/3bY1xhvi8isl/FtRvccihJek9XdjbYs=";
+      url = "https://cache.agilebits.com/dist/1P/op2/pkg/v2.44.0/op_linux_amd64_v2.44.0.zip";
+      sha256 = "sha256-D8G8+2TH785JZ0GXLrr+QqO0r/X3Qgt1PKv1kEQl6Es=";
     };
   };
   cc-switch-cli = {
@@ -24,10 +24,10 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.354";
+    version = "2.1.356";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.354/linux-x64/claude";
-      sha256 = "sha256-kN5PMn45t1DZWS9cUlSzmPQ7XbxvqpHcaItwBpZu1+U=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.356/linux-x64/claude";
+      sha256 = "sha256-VWgwdRxwE2FcxqHv/f/G+otvfoUaxhhCbFjMMZ//aLw=";
     };
   };
   codex = {
@@ -182,7 +182,7 @@
       repo = "opencode";
       rev = "v2.6.7";
       fetchSubmodules = false;
-      sha256 = "sha256-xudAQFYhpffHLRz/04Vb7CMYLFA4a7flJibnkuU5SUk=";
+      sha256 = "sha256-pkiPyOek0zTL6rzXarDC2mvJOozJckXx/H6IpHxELoc=";
     };
   };
   opencode-bin = {

@@ -7,11 +7,11 @@
         "passthru": null,
         "pinned": false,
         "src": {
-            "sha256": "sha256-FZMuZKEAhcE/3bY1xhvi8isl/FtRvccihJek9XdjbYs=",
+            "sha256": "sha256-D8G8+2TH785JZ0GXLrr+QqO0r/X3Qgt1PKv1kEQl6Es=",
             "type": "tarball",
-            "url": "https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_linux_amd64_v2.43.0.zip"
+            "url": "https://cache.agilebits.com/dist/1P/op2/pkg/v2.44.0/op_linux_amd64_v2.44.0.zip"
         },
-        "version": "2.43.0"
+        "version": "2.44.0"
     },
     "cc-switch-cli": {
         "cargoLock": null,
@@ -37,11 +37,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-kN5PMn45t1DZWS9cUlSzmPQ7XbxvqpHcaItwBpZu1+U=",
+            "sha256": "sha256-VWgwdRxwE2FcxqHv/f/G+otvfoUaxhhCbFjMMZ//aLw=",
             "type": "url",
-            "url": "https://downloads.claude.ai/claude-code-releases/2.1.354/linux-x64/claude"
+            "url": "https://downloads.claude.ai/claude-code-releases/2.1.356/linux-x64/claude"
         },
-        "version": "2.1.354"
+        "version": "2.1.356"
     },
     "codex": {
         "cargoLock": null,
@@ -320,7 +320,7 @@
             "owner": "anomalyco",
             "repo": "opencode",
             "rev": "v2.6.7",
-            "sha256": "sha256-xudAQFYhpffHLRz/04Vb7CMYLFA4a7flJibnkuU5SUk=",
+            "sha256": "sha256-pkiPyOek0zTL6rzXarDC2mvJOozJckXx/H6IpHxELoc=",
             "sparseCheckout": [],
             "type": "github"
         },
