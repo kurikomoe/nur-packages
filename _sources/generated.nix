@@ -24,31 +24,31 @@
   };
   claude-code = {
     pname = "claude-code";
-    version = "2.1.356";
+    version = "2.1.357";
     src = fetchurl {
-      url = "https://downloads.claude.ai/claude-code-releases/2.1.356/linux-x64/claude";
-      sha256 = "sha256-VWgwdRxwE2FcxqHv/f/G+otvfoUaxhhCbFjMMZ//aLw=";
+      url = "https://downloads.claude.ai/claude-code-releases/2.1.357/linux-x64/claude";
+      sha256 = "sha256-E6CnOx/6xd0CfWrpFxX+LSP1xk1qSN33C3AS+ezl3GI=";
     };
   };
   codex = {
     pname = "codex";
-    version = "0.179.0";
+    version = "0.180.0";
     src = fetchurl {
-      url = "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
-      sha256 = "sha256-2vAqw0F3XH8IBI03Dqf2XXyfrqxPa4iCelz1vVen4ck=";
+      url = "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-unknown-linux-musl.tar.zst";
+      sha256 = "sha256-3Ml6vAo29XfJcF+ZBuP9+wQVYTidrPHh7Rjj8J8BKKE=";
     };
   };
   deploy-rs = {
     pname = "deploy-rs";
-    version = "0dda8bf218e333833cb7490fab343f86c5e26237";
+    version = "0ce0cab976b2b9fad4ebbe21d366300830f4a67a";
     src = fetchFromGitHub {
       owner = "serokell";
       repo = "deploy-rs";
-      rev = "0dda8bf218e333833cb7490fab343f86c5e26237";
+      rev = "0ce0cab976b2b9fad4ebbe21d366300830f4a67a";
       fetchSubmodules = false;
-      sha256 = "sha256-KFW8PbTm27l0LlIF98I5TprjrFcnWW5trr3DjbMG04U=";
+      sha256 = "sha256-kGDkmMIvKt7Kiq3tzIa+iHVVG2SPH+6tNcbm57sp65U=";
     };
-    date = "2026-12-14";
+    date = "2026-12-23";
   };
   devenv = {
     pname = "devenv";
