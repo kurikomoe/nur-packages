@@ -90,10 +90,10 @@
   };
   dsh-tui = {
     pname = "dsh-tui";
-    version = "0.21.3";
+    version = "0.21.4";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.21.3.tgz";
-      sha256 = "sha256-rud7ggWBPOsphvclTxnDlACyfXgit5ovJbBLfsYVb7Q=";
+      url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.21.4.tgz";
+      sha256 = "sha256-AYeKO6ZXp30MgFIgqmWfa3a+zwDAvm7Yr6lwQY3RQMs=";
     };
   };
   font-firacode = {
@@ -217,13 +217,13 @@
   };
   shellfirm = {
     pname = "shellfirm";
-    version = "v0.4.3";
+    version = "v0.4.4";
     src = fetchFromGitHub {
       owner = "kaplanelad";
       repo = "shellfirm";
-      rev = "v0.4.3";
+      rev = "v0.4.4";
       fetchSubmodules = false;
-      sha256 = "sha256-Fd8R5R5BpVEH0CzWt06cMp9NZU12j5URFMrgslfniAs=";
+      sha256 = "sha256-a14wO8G7tBYVaSZWHHhouBHcKTioKtCdiNWX86w4CcE=";
     };
   };
   tgt = {
