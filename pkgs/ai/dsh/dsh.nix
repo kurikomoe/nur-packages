@@ -16,7 +16,7 @@ in
     pname = "dsh";
     inherit (res) version src;
 
-    npmDepsHash = "sha256-U6/a9eOC57VOD41VPtcCLfUfOWlnvfEmOB+08OCL2+U=";
+    npmDepsHash = "sha256-QDii2onLNm7Qxbv2o5l6W48kOJUu7BD3MO5BViyjjcg=";
     npmFlags = ["--ignore-scripts"];
     dontNpmBuild = true;
 

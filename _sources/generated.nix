@@ -82,18 +82,18 @@
   };
   dsh = {
     pname = "dsh";
-    version = "0.3.0-rc.4";
+    version = "0.3.0-rc.5";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.4.tgz";
-      sha256 = "sha256-tPsdRBoiSa0Pv9rb5Dli3JNh7JAYaSG5yOk9YVrOg4I=";
+      url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.5.tgz";
+      sha256 = "sha256-3a4JPLRBcUCS6MMmk3ceFtuq/fSnNtnGO+I4k3GyR9c=";
     };
   };
   dsh-tui = {
     pname = "dsh-tui";
-    version = "0.21.4";
+    version = "0.22.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.21.4.tgz";
-      sha256 = "sha256-AYeKO6ZXp30MgFIgqmWfa3a+zwDAvm7Yr6lwQY3RQMs=";
+      url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.22.0.tgz";
+      sha256 = "sha256-JCkDygsjdx6N6kxXXK0X/RGx+6qGmIhthSeJvFJl5nI=";
     };
   };
   font-firacode = {
@@ -240,24 +240,24 @@
   };
   trzsz = {
     pname = "trzsz";
-    version = "v1.2.1";
+    version = "v1.2.2";
     src = fetchFromGitHub {
       owner = "trzsz";
       repo = "trzsz-go";
-      rev = "v1.2.1";
+      rev = "v1.2.2";
       fetchSubmodules = false;
-      sha256 = "sha256-H5EhMDXmqln+daWoO2zSybj8NvyLhCow/eMRLK0Se5M=";
+      sha256 = "sha256-hJa7bu4N43jRQacVYhtYpATwJUneSlSelRXxTl6Qn+o=";
     };
   };
   trzsz-ssh = {
     pname = "trzsz-ssh";
-    version = "v0.1.29";
+    version = "v0.1.30";
     src = fetchFromGitHub {
       owner = "trzsz";
       repo = "trzsz-ssh";
-      rev = "v0.1.29";
+      rev = "v0.1.30";
       fetchSubmodules = false;
-      sha256 = "sha256-/C3YAb9ui824ICWpNyEotcK0T79EBdtwF7+nheyAO/E=";
+      sha256 = "sha256-tipZEcypvdF7iLeb9ZVmz4mk0N1FlrFFwrncwq6QrVM=";
     };
   };
 }
