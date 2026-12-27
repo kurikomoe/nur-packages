@@ -144,11 +144,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-3a4JPLRBcUCS6MMmk3ceFtuq/fSnNtnGO+I4k3GyR9c=",
+            "sha256": "sha256-6vKCQWSFCb860oSUG/qASHYDzID2VGZPMXqMPRHq1s4=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.3.0-rc.5.tgz"
+            "url": "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.4.0-rc.1.tgz"
         },
-        "version": "0.3.0-rc.5"
+        "version": "0.4.0-rc.1"
     },
     "dsh-tui": {
         "cargoLock": null,
@@ -159,11 +159,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-JCkDygsjdx6N6kxXXK0X/RGx+6qGmIhthSeJvFJl5nI=",
+            "sha256": "sha256-rsZRPTtKIEnxi8NkSy61cmYB2+NUe6cY8kWHzNdLOsQ=",
             "type": "url",
-            "url": "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.22.0.tgz"
+            "url": "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.22.1.tgz"
         },
-        "version": "0.22.0"
+        "version": "0.22.1"
     },
     "font-firacode": {
         "cargoLock": null,
