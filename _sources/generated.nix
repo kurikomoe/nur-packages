@@ -16,10 +16,10 @@
   };
   cc-switch-cli = {
     pname = "cc-switch-cli";
-    version = "5.13.0";
+    version = "5.13.1";
     src = fetchurl {
-      url = "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-linux-x64-musl.tar.gz";
-      sha256 = "sha256-q3RF/XH/8PYaUjVuh/GY1fGqq22m3Sjq+cx/aBGLz3E=";
+      url = "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.1/cc-switch-cli-v5.13.1-linux-x64-musl.tar.gz";
+      sha256 = "sha256-YJxTM0OQgsPhzY/gTTRVHovUk+SYYMYd7y7MXI87Plw=";
     };
   };
   claude-code = {
@@ -52,13 +52,13 @@
   };
   devenv = {
     pname = "devenv";
-    version = "v2.4.0";
+    version = "v2.5.0";
     src = fetchFromGitHub {
       owner = "cachix";
       repo = "devenv";
-      rev = "v2.4.0";
+      rev = "v2.5.0";
       fetchSubmodules = false;
-      sha256 = "sha256-MCSbrGsgWXod/Qzk4v5tYO/fev1d5OcEGZ2vzVAvMfQ=";
+      sha256 = "sha256-DBUJVMF2qBcitrZZO4AU3cu5JPm0LXY2V9eKRdQc5ns=";
     };
   };
   dotnet-script = {

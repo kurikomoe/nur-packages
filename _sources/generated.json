@@ -22,11 +22,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-q3RF/XH/8PYaUjVuh/GY1fGqq22m3Sjq+cx/aBGLz3E=",
+            "sha256": "sha256-YJxTM0OQgsPhzY/gTTRVHovUk+SYYMYd7y7MXI87Plw=",
             "type": "url",
-            "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-linux-x64-musl.tar.gz"
+            "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.1/cc-switch-cli-v5.13.1-linux-x64-musl.tar.gz"
         },
-        "version": "5.13.0"
+        "version": "5.13.1"
     },
     "claude-code": {
         "cargoLock": null,
@@ -93,12 +93,12 @@
             "name": null,
             "owner": "cachix",
             "repo": "devenv",
-            "rev": "v2.4.0",
-            "sha256": "sha256-MCSbrGsgWXod/Qzk4v5tYO/fev1d5OcEGZ2vzVAvMfQ=",
+            "rev": "v2.5.0",
+            "sha256": "sha256-DBUJVMF2qBcitrZZO4AU3cu5JPm0LXY2V9eKRdQc5ns=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.4.0"
+        "version": "v2.5.0"
     },
     "dotnet-script": {
         "cargoLock": null,
