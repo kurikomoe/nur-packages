@@ -82,18 +82,18 @@
   };
   dsh = {
     pname = "dsh";
-    version = "0.4.0-rc.1";
+    version = "0.4.0-rc.2";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.4.0-rc.1.tgz";
-      sha256 = "sha256-6vKCQWSFCb860oSUG/qASHYDzID2VGZPMXqMPRHq1s4=";
+      url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-0.4.0-rc.2.tgz";
+      sha256 = "sha256-Ez6sjlqNW4XabJ2PHBGX0NY5Dzg3psgLPZ/C7SjmbAc=";
     };
   };
   dsh-tui = {
     pname = "dsh-tui";
-    version = "0.22.1";
+    version = "0.22.2";
     src = fetchurl {
-      url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.22.1.tgz";
-      sha256 = "sha256-rsZRPTtKIEnxi8NkSy61cmYB2+NUe6cY8kWHzNdLOsQ=";
+      url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-0.22.2.tgz";
+      sha256 = "sha256-kr/bBpqo2sRAy+D2D0cwTC7nkzcbiJ900oZ52QKew+s=";
     };
   };
   font-firacode = {
@@ -176,13 +176,13 @@
   };
   opencode = {
     pname = "opencode";
-    version = "v2.6.7";
+    version = "v2.7.0";
     src = fetchFromGitHub {
       owner = "anomalyco";
       repo = "opencode";
-      rev = "v2.6.7";
+      rev = "v2.7.0";
       fetchSubmodules = false;
-      sha256 = "sha256-pkiPyOek0zTL6rzXarDC2mvJOozJckXx/H6IpHxELoc=";
+      sha256 = "sha256-sQaMx1kDdsgA6WiDwSWCKtsgCSXv9OT1Go6NlZ7Uoic=";
     };
   };
   opencode-bin = {
