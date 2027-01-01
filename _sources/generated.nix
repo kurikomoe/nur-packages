@@ -4,7 +4,8 @@
   fetchurl,
   fetchFromGitHub,
   dockerTools,
-}: {
+}:
+{
   "1password-cli-linux" = {
     pname = "1password-cli-linux";
     version = "2.44.0";
@@ -176,6 +177,7 @@
     cargoLock."Cargo.lock" = {
       lockFile = ./. + "/sha256-FE+B7DWXT_hoyZw6v01vg4xHhPLM+1nI_dXsahAzLhk=/Cargo.lock";
       outputHashes = {
+        
       };
     };
     date = "2026-09-23";
@@ -223,13 +225,13 @@
   };
   shellfirm = {
     pname = "shellfirm";
-    version = "v0.4.4";
+    version = "v0.4.5";
     src = fetchFromGitHub {
       owner = "kaplanelad";
       repo = "shellfirm";
-      rev = "v0.4.4";
+      rev = "v0.4.5";
       fetchSubmodules = false;
-      sha256 = "sha256-a14wO8G7tBYVaSZWHHhouBHcKTioKtCdiNWX86w4CcE=";
+      sha256 = "sha256-LwsqGOqTZhzSxJziyNXY/vaHPCzXQJ+dea8MYewy5/Q=";
     };
   };
   tgt = {
