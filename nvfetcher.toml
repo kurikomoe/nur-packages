@@ -151,3 +151,8 @@ fetch.url = "https://registry.npmjs.org/@deepseek-ai/dsh/-/dsh-$ver.tgz"
 [dsh-tui]
 src.cmd = "npm view @deepseek-harness-tui/dsh-tui version"
 fetch.url = "https://registry.npmjs.org/@deepseek-harness-tui/dsh-tui/-/dsh-tui-$ver.tgz"
+
+[antigravity]
+src.github_tag = "google-antigravity/antigravity-cli"
+src.include_regex = "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+fetch.url = "https://github.com/google-antigravity/antigravity-cli/releases/download/$ver/agy_cli_linux_x64.tar.gz"

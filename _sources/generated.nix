@@ -4,14 +4,21 @@
   fetchurl,
   fetchFromGitHub,
   dockerTools,
-}:
-{
+}: {
   "1password-cli-linux" = {
     pname = "1password-cli-linux";
     version = "2.44.0";
     src = fetchTarball {
       url = "https://cache.agilebits.com/dist/1P/op2/pkg/v2.44.0/op_linux_amd64_v2.44.0.zip";
       sha256 = "sha256-D8G8+2TH785JZ0GXLrr+QqO0r/X3Qgt1PKv1kEQl6Es=";
+    };
+  };
+  antigravity = {
+    pname = "antigravity";
+    version = "1.6.7";
+    src = fetchurl {
+      url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.7/agy_cli_linux_x64.tar.gz";
+      sha256 = "sha256-W5d2FAAcy5RjdTuJBzx4rSo4yx8o9BFRL58XZOjX9Zc=";
     };
   };
   cc-switch-cli = {
@@ -169,7 +176,6 @@
     cargoLock."Cargo.lock" = {
       lockFile = ./. + "/sha256-FE+B7DWXT_hoyZw6v01vg4xHhPLM+1nI_dXsahAzLhk=/Cargo.lock";
       outputHashes = {
-        
       };
     };
     date = "2026-09-23";
